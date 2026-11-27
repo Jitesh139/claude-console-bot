@@ -29,7 +29,7 @@ def on_dashboard(url):
 
 
 def add(names):
-    # Plain Chrome, not automated: Google blocks sign-in from automation-controlled browsers.
+    # Plain Chrome, not automated: Google hello blocks sign-in from automation-controlled browsers.
     PROFILES.mkdir(exist_ok=True)
     procs = {n: subprocess.Popen([CHROME, f"--user-data-dir={PROFILES / n}", "https://accounts.google.com"]) for n in names}
     for n, proc in procs.items():
